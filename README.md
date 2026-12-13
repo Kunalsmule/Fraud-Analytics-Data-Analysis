@@ -2,7 +2,6 @@
 ![Alt text](https://github.com/Kunalsmule/Fraud-Analytics-Data-Analysis/blob/main/Screenshot%202026-12-12%20221045.png).
 **Tools:** SQL Server · Python · Power BI
 **Project focus:** Fraud pattern analysis, transaction behavior, balance anomalies and fraud control performance
-
 ## 1. Executive Summary & Management Problem
 
 This project investigates fraudulent financial transactions, examines transaction level balance behavior and evaluates the performance of an existing fraud flagging indicator. The objective is to help management understand where fraud is concentrated, identify patterns that warrant investigation and assess whether existing controls are capturing known fraudulent activity.
